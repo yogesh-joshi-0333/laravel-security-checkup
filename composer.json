@@ -1,0 +1,47 @@
+{
+    "name": "yogeshjoshi/laravel-security-checkup",
+    "version": "1.0.0",
+    "description": "Laravel package for security permission checks.",
+    "keywords": [
+        "laravel",
+        "security",
+        "permission",
+        "checkup"
+    ],
+    "authors": [
+        {
+            "name": "Yogesh Joshi",
+            "email": "joshiyogesh0333@gmail.com"
+        }
+    ],
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "SecurityCheckup\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SecurityCheckup\\SecurityCheckupServiceProvider"
+            ],
+            "aliases": {
+                "SecurityCheckup": "SecurityCheckup\\Facades\\SecurityCheckup"
+            }
+        }
+    },
+    "require": {
+        "php": ">=8.0",
+        "laravel/framework": "^8.0 || ^9.0 || ^10.0 || ^11.0 || ^12.0"
+    },
+    "support": {
+        "email": "joshiyogesh0333@gmail.com",
+        "issues": "https://github.com/yogesh-joshi-0333/laravel-security-checkup/issues",
+        "source": "https://github.com/yogesh-joshi-0333/laravel-security-checkup"
+    }
+}
